@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="UtiliTools Gratis: herramientas gratuitas online.">
+<title>UtiliTools Gratis</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h2>🛠️ UtiliTools <span>Gratis</span></h2>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#herramientas">Herramientas</a>
+        <a href="#nosotros">Nosotros</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <h1>Herramientas gratuitas para todos</h1>
+    <p>Soluciones rápidas, sencillas y gratuitas.</p>
+    <input type="search" id="buscador" placeholder="Buscar herramientas...">
+</section>
+
+<main>
+<div class="anuncio">Espacio reservado para publicidad</div>
+
+<h2 id="herramientas">Nuestras herramientas gratuitas</h2>
+
+<div class="grid">
+    <article class="card">
+        <h3>🧮 Calculadora</h3>
+        <p>Realiza operaciones matemáticas.</p>
+        <input type="number" id="n1" placeholder="Primer número">
+        <input type="number" id="n2" placeholder="Segundo número">
+        <button onclick="calcular('+')">Sumar</button>
+        <button onclick="calcular('-')">Restar</button>
+        <button onclick="calcular('*')">Multiplicar</button>
+        <button onclick="calcular('/')">Dividir</button>
+        <p id="resultado"></p>
+    </article>
+
+    <article class="card">
+        <h3>📊 Calculadora de porcentajes</h3>
+        <input type="number" id="porcentaje" placeholder="Porcentaje">
+        <input type="number" id="cantidad" placeholder="Cantidad">
+        <button onclick="porcentajes()">Calcular</button>
+        <p id="resultadoPorcentaje"></p>
+    </article>
+
+    <article class="card">
+        <h3>🔐 Generador de contraseñas</h3>
+        <button onclick="generar()">Generar contraseña</button>
+        <p id="clave"></p>
+    </article>
+
+    <article class="card">
+        <h3>📝 Contador de palabras</h3>
+        <textarea id="texto" placeholder="Escribe tu texto aquí"></textarea>
+        <p id="contador">0 palabras | 0 caracteres</p>
+    </article>
+</div>
+
+<div class="anuncio">Espacio reservado para publicidad</div>
+
+<section id="nosotros">
+    <h2>Sobre nosotros</h2>
+    <p>UtiliTools Gratis ofrece herramientas online gratuitas para facilitar tus tareas diarias.</p>
+</section>
+</main>
+
+<footer>
+    © 2026 UtiliTools Gratis | Todos los derechos reservados.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
