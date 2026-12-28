@@ -61,8 +61,38 @@
         <textarea id="texto" placeholder="Escribe tu texto aquí"></textarea>
         <p id="contador">0 palabras | 0 caracteres</p>
     </article>
-</div>
+    <article class="card">
+        <h3>🌡️ Conversor de temperatura</h3>
+        <input type="number" id="temperatura" placeholder="Temperatura">
+        <select id="tipoTemperatura">
+            <option value="cf">Celsius a Fahrenheit</option>
+            <option value="fc">Fahrenheit a Celsius</option>
+        </select>
+        <button onclick="convertirTemperatura()">Convertir</button>
+        <p id="resultadoTemperatura"></p>
+    </article>
 
+    <article class="card">
+        <h3>📏 Conversor de kilómetros a millas</h3>
+        <input type="number" id="kilometros" placeholder="Kilómetros">
+        <button onclick="convertirDistancia()">Convertir</button>
+        <p id="resultadoDistancia"></p>
+    </article>
+
+    <article class="card">
+        <h3>🎂 Calculadora de edad</h3>
+        <input type="date" id="fechaNacimiento">
+        <button onclick="calcularEdad()">Calcular edad</button>
+        <p id="resultadoEdad"></p>
+    </article>
+
+    <article class="card">
+        <h3>🎲 Generador de números aleatorios</h3>
+        <input type="number" id="minimo" placeholder="Número mínimo">
+        <input type="number" id="maximo" placeholder="Número máximo">
+        <button onclick="generarNumero()">Generar número</button>
+        <p id="resultadoNumero"></p>
+    </article></div>
 <div class="anuncio">Espacio reservado para publicidad</div>
 
 <section id="nosotros">
